@@ -71,6 +71,21 @@ No additional Python libraries are required.
 
 This is a beginner-level TCP port scanner. It scans ports sequentially and does not include advanced error handling, service identification, or vulnerability detection.
 
-## Disclaimer
+This project was created for educational purposes and tested within my own home lab.
 
-This project was created for educational purposes and tested within my own home lab. Only scan systems you own or have permission to test.
+## Lab Screenshots
+
+### 1. Windows Localhost Scan
+![Localhost Scan](01_localhost_scan.png)
+
+### 2. HTTP Server Running
+![Open Port Test](02_http_server_open.png)
+
+### 3. HTTP Server Stopped
+![Closed Port Test](03_http_server_stopped.png)
+
+### 4. Ubuntu Virtual Machine Scan
+![Ubuntu VM Scan](04_ubuntu_vm_scan.png)
+
+
+
